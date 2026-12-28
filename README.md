@@ -7,6 +7,7 @@ This repository contains the leetcode problems i solve along the way for practic
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/tul1kaa/DSA--Java/tree/master/0125-valid-palindrome) |
+| [0242-valid-anagram](https://github.com/tul1kaa/DSA--Java/tree/master/0242-valid-anagram) |
 | [1021-remove-outermost-parentheses](https://github.com/tul1kaa/DSA--Java/tree/master/1021-remove-outermost-parentheses) |
 ## Stack
 |  |
@@ -20,4 +21,12 @@ This repository contains the leetcode problems i solve along the way for practic
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/tul1kaa/DSA--Java/tree/master/0125-valid-palindrome) |
+## Hash Table
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/tul1kaa/DSA--Java/tree/master/0242-valid-anagram) |
+## Sorting
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/tul1kaa/DSA--Java/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
