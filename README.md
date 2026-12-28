@@ -6,6 +6,7 @@ This repository contains the leetcode problems i solve along the way for practic
 ## String
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/tul1kaa/DSA--Java/tree/master/0125-valid-palindrome) |
 | [1021-remove-outermost-parentheses](https://github.com/tul1kaa/DSA--Java/tree/master/1021-remove-outermost-parentheses) |
 ## Stack
 |  |
@@ -15,4 +16,8 @@ This repository contains the leetcode problems i solve along the way for practic
 |  |
 | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/tul1kaa/DSA--Java/tree/master/1021-remove-outermost-parentheses) |
+## Two Pointers
+|  |
+| ------- |
+| [0125-valid-palindrome](https://github.com/tul1kaa/DSA--Java/tree/master/0125-valid-palindrome) |
 <!---LeetCode Topics End-->
