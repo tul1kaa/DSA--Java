@@ -7,6 +7,7 @@ This repository contains the leetcode problems i solve along the way for practic
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/tul1kaa/DSA--Java/tree/master/0013-roman-to-integer) |
+| [0014-longest-common-prefix](https://github.com/tul1kaa/DSA--Java/tree/master/0014-longest-common-prefix) |
 | [0125-valid-palindrome](https://github.com/tul1kaa/DSA--Java/tree/master/0125-valid-palindrome) |
 | [0205-isomorphic-strings](https://github.com/tul1kaa/DSA--Java/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/tul1kaa/DSA--Java/tree/master/0242-valid-anagram) |
@@ -37,4 +38,12 @@ This repository contains the leetcode problems i solve along the way for practic
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/tul1kaa/DSA--Java/tree/master/0013-roman-to-integer) |
+## Array
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/tul1kaa/DSA--Java/tree/master/0014-longest-common-prefix) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/tul1kaa/DSA--Java/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
