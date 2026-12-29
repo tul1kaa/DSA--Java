@@ -1,32 +1,34 @@
+
 class Solution {
     public String reverseWords(String s) {
-        s=s.trim();
-        s=s+' ';
-        char arr[]=new char[s.length()];
-        int p=arr.length-1;
-        String word="";
-        for(int i=0;i<s.length();i++)
-        {
-            if(s.charAt(i)!=' ') word=word+s.charAt(i);
-                else
-                {
-                    if(!word.isEmpty()){
-                    for(int j=word.length()-1;j>=0;j--)
-                    {
-                        arr[p]=word.charAt(j);
-                        p--;
-                    }
-                    arr[p]=' ';
-                    p--;
-                    word="";
-                }}
+
+        StringBuilder sb = new StringBuilder();
+        StringBuilder word = new StringBuilder();
+
+        for (int i = s.length() - 1; i >= 0; i--) {
+
+            if (s.charAt(i) != ' ') {
+                word.append(s.charAt(i));
             }
-            String st=String.valueOf(arr);
-            st=st.trim();
-            return st;
-            
+            else if (word.length() > 0) {
+
+                if (sb.length() > 0) {
+                    sb.append(' ');
+                }
+
+                sb.append(word.reverse());
+                word.setLength(0);
+            }
         }
-        
 
+        // Process the first word
+        if (word.length() > 0) {
+            if (sb.length() > 0) {
+                sb.append(' ');
+            }
+            sb.append(word.reverse());
+        }
 
+        return sb.toString();
     }
+}
