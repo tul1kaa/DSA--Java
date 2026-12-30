@@ -17,7 +17,7 @@ class Solution {
 
         for (; i < s.length(); i++) {
 
-            if (!Character.isDigit(s.charAt(i))) {
+            if (s.charAt(i) < '0' || s.charAt(i) > '9') {
                 break;
             }
 
