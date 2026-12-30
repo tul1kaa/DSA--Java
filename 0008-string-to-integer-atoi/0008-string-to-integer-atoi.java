@@ -5,15 +5,12 @@ class Solution {
 
         if (s.isEmpty()) return 0;
 
-        int sign = 1;
         int i = 0;
 
-        if (s.charAt(0) == '-') {
-            sign = -1;
+        if (s.charAt(0) == '-'||s.charAt(i)=='+') {
+    
             i++;
-        }
-        else if (s.charAt(0) == '+') {
-            i++;
+
         }
 
         long num = 0;
@@ -29,11 +26,11 @@ class Solution {
             num = num * 10 + digit;
 
             if (num > Integer.MAX_VALUE) {
-                if (sign == 1) return Integer.MAX_VALUE;
-                else return Integer.MIN_VALUE;
+                if (s.charAt(0)=='-') return Integer.MIN_VALUE;
+                else return Integer.MAX_VALUE;
             }
         }
-
-        return (int)(num * sign);
+        if(s.charAt(0)=='-')num=-num;
+        return (int)num;
     }
 }
