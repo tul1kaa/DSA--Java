@@ -1,4 +1,4 @@
-class Solution {
+/*class Solution {
     public List<List<String>> groupAnagrams(String[] strs) {
 
         List<List<String>> result = new ArrayList<>();
@@ -57,5 +57,44 @@ class Solution {
         }
 
         return result;
+    }
+}*/
+
+class Solution {
+    public List<List<String>> groupAnagrams(String[] strs) {
+
+        HashMap<String, ArrayList<String>> hm = new HashMap<>();
+
+        for (int i = 0; i < strs.length; i++) {
+
+            int[] arr = new int[26];
+
+            // Calculate character frequencies
+            for (int j = 0; j < strs[i].length(); j++) {
+                arr[strs[i].charAt(j) - 'a']++;
+            }
+
+            // Convert frequency array into a String key
+            StringBuilder sb = new StringBuilder();
+
+            for (int p = 0; p < arr.length; p++) {
+                sb.append(arr[p]);
+                sb.append("#");
+            }
+
+            String freq = sb.toString();
+
+            // Group anagrams using the frequency key
+            if (hm.containsKey(freq)) {
+                hm.get(freq).add(strs[i]);
+            } 
+            else {
+                ArrayList<String> group = new ArrayList<>();
+                group.add(strs[i]);
+                hm.put(freq, group);
+            }
+        }
+
+        return new ArrayList<>(hm.values());
     }
 }
